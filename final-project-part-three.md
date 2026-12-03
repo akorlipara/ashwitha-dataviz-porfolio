@@ -1,9 +1,9 @@
 | [home page](https://akorlipara.github.io/ashwitha-dataviz-porfolio/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
 # The final data story
-> Include a link to your final data story on Shorthand, Esri StoryMaps, etc. here. 
+> [Shorthand](https://carnegiemellon.shorthandstories.com/copy/index.html) 
 
-Text here!
+Here is the link to the final version of my Shorthand with all the changes I made from Part I and II.
 
 # Changes made since Part II
 > Include few paragraphs that reflects on changes you made since the completion of Part II. 

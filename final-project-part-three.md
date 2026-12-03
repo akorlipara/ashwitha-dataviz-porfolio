@@ -12,22 +12,14 @@ To begin, based on the user feedback I received I made changes to each of my fou
 The next set of changes I made are related to the overall clarity of the story. A common feedback I received through my interviews was expanding on the call to action. This prompted me to split my call to action into 3 separate sections. The first page includes the Pittsburgh heat map of accessibility from Low to High. I used this visual to highlight potential candidates for future branches. The second page specifically pertains around other key urban factors community members can look into investigating such as education, population density, and mobility. I did this so that it gives a reader clear indication of other areas to explore to explain why this gap exists. The third page lists several alternative literary resources available to Pittsburgh residents. These range from Little Free Libraries to digital resources Pittsburgh residents can take advantage of from home. Additionally, I added a limitations section to my acknowledgments because one of my interviewees brought up the possibility of additionally resources/locations. This will help to improve the other clarity of the scope I am working within for the particular story I am aiming to tell. 
 
 ## The audience
-> Talk about who you identified as the audience for your final data story.  Include any other information you've used that helped you narrow the focus (e.g. insights from your interviews, personas, etc.).  Note any specific adjustments you made to your final project to make it work for your audience.
-
 For my final data story, I identified two specific target audiences. The first target audience are Pittsburgh residents, as Pittsburgh is the geographical focus for this project. Within this group, I specifically identified those who frequently go to the library and those who rarely go to the library. This is because both of these groups have the potential for utilizing these resources, and therefore would be useful groups to gather insights from. The second target audience I identified are community members who care about societal issues like literacy rates and equitable accessibility to free resources for learning. I choose this specific audience group because they would be the community members who genuinely care about these gaps and would work towards closing them. Therefore, for my interviews I made sure to reach out to someone I knew in the MISM program with a teaching background to gather and learn from their insights. This specific interview gave me more feedback regarding the call to action, which prompted me add more sections to my final project so there were clear takeaways for readers. 
 
-## Final design decisions
-> You can specifically break out your design decisions here, or include it under *Changes made since Part II* and delete this section. Talk about the design decisions you had to make along the way, and reflect on anything in particular that stands out to you that you learned working through the process.  Include any other information that helps round out your data story. 
-
-Text here!
-
 ## References
-> **You should have already included detailed references on your Shorthand story** - if so, you do not need to list them twice, unless you used additional references for specific to your writeup. Use this section to capture any additional special notes or information necessary. If there is additional information for your shorthand readers that you've placed on this page, link from Shorthand to this page. Make sure to double-check that you aren't using copyright material and that you have added / updated any citations or other content that you used to create your data story.  Make sure you have cited external sources correctly.
+Listed in Shorthand and Parts I, II. 
 
 ## AI acknowledgements
-> If you used AI to help you complete this assignment (within the parameters of the instruction and course guidelines), detail your use of AI for this assignment here.
-
-Text here!
+ChatGPT: Helped me with problem solving my tableau visualization changes. 
+Shorthand AI: Generated images/videos throughout. Built the "Key Urban Factors" and "Alternatives" pages. 
 
 # Final thoughts
 > You can summarize any final thoughts / reflections that don't fit well in the previous sections here.  How did it go?  What did you run out of time for, or wish you had a chance to revisit?  What were you most excited about?  Include any final reflections as you think they might help us understand your process.  If you already included such reflections elsewhere, you can delete this section. 

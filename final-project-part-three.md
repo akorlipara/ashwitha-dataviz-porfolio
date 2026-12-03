@@ -6,9 +6,7 @@
 Here is the link to the final version of my Shorthand with all the changes I made from Part I and II.
 
 # Changes made since Part II
-> Include few paragraphs that reflects on changes you made since the completion of Part II. 
-
-Text here!
+I have made several changes to my Shorthand since Part II, from data visual design improvements to increasing the clarity on the call to action. To begin, based on the user feedback I received I made changes to each of my four data visualizations. For the Carnegie Library Locations map, I included the labels that corresponded with each library. Additionally, I changed the color to better fit the theme of my Shorthand and make it more visually cohesive for a reader. Next I made changes to my bar graph, which was by far the most confusing visual to readers when I went through all the feedback. I choose to filter down the number of neighborhoods to only include the bottom 15 in terms of accessibility.
 
 ## The audience
 > Talk about who you identified as the audience for your final data story.  Include any other information you've used that helped you narrow the focus (e.g. insights from your interviews, personas, etc.).  Note any specific adjustments you made to your final project to make it work for your audience.

@@ -19,11 +19,10 @@ Listed in Shorthand and Parts I, II.
 
 ## AI acknowledgements
 ChatGPT: Helped me with problem solving my tableau visualization changes. 
+
 Shorthand AI: Generated images/videos throughout. Built the "Key Urban Factors" and "Alternatives" pages. 
 
 # Final thoughts
-> You can summarize any final thoughts / reflections that don't fit well in the previous sections here.  How did it go?  What did you run out of time for, or wish you had a chance to revisit?  What were you most excited about?  Include any final reflections as you think they might help us understand your process.  If you already included such reflections elsewhere, you can delete this section. 
-
-Text here!
+Overall I really enjoyed this project and feel like I learned a lot through this process. The area I was able to learn the most from was getting feedback when making changes. That process pointed out a lot of areas where my storytelling was lacking or unclear, and ultimately helped me improve the project. From the feedback I learned the happy medium of less is more but not too little when it came to my data visualizations. If I had more time, I would go in and start investigating some of the key urban factors I mentioned in my call to action to see if any of those could possibly explain the gaps. All in all I was excited to share my findings with Carnegie Mellon students as we are all currently Pittsburgh residents who could benefit from access to public libraries for our learning and growth.   
 
 
